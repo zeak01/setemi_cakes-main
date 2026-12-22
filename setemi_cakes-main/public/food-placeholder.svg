@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#eee4d6"/>
+  <circle cx="400" cy="300" r="180" fill="#fffaf2"/>
+  <circle cx="400" cy="300" r="152" fill="#d9c4a6"/>
+  <circle cx="400" cy="300" r="127" fill="#f5eee2"/>
+  <path d="M375 242c0-16 12-28 28-28s28 12 28 28c0 19-28 48-28 48s-28-29-28-48zm90 49c0-11 8-19 19-19s19 8 19 19c0 13-19 33-19 33s-19-20-19-33zM280 341c0-13 10-23 23-23s23 10 23 23c0 16-23 40-23 40s-23-24-23-40z" fill="#d96837" opacity=".75"/>
+  <text x="400" y="515" text-anchor="middle" fill="#817d73" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">SETEMI · FOOD IMAGE</text>
+</svg>

@@ -1,0 +1,15 @@
+# SETEMI Cakes and Varieties
+
+SETEMI Cakes and Varieties is a food storefront with an online menu for meals, pastries, snacks and treats. Customers can browse the menu, submit an order request, and contact the team through the website.
+
+## Main pages
+
+- [Home](/): Discover the SETEMI storefront.
+- [Menu](/menu): Browse available menu items.
+- [About](/about): Learn about SETEMI Cakes and Varieties.
+- [Contact](/contact): Send a message to the SETEMI team.
+
+## Notes
+
+- Product availability and final order details are confirmed by SETEMI.
+- The website does not collect payment online.

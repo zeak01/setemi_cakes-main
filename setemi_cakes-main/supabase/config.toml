@@ -1,0 +1,8 @@
+[functions.send-order-email]
+verify_jwt = false
+
+[functions.send-admin-notification]
+verify_jwt = false
+
+[functions.send-contact-email]
+verify_jwt = false
